@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updatedAt": "2026-12-08T01:50:32.478735+00:00",
+    "updatedAt": "2026-12-08T23:35:33.764533+00:00",
     "source": "Automated \u2014 GitHub Actions (GDELT live signals, ReliefWeb skipped \u2014 no appname)",
     "generator": "manual",
     "contentUpdatedAt": "2026-10-29T02:26:58.077417+00:00",
     "contentSource": "Manual research refresh, 29 Oct 2026 \u2014 WHO DON-620/622, ECDC, UKHSA week 41\u201342, national MoH/DGHS bulletins, WHO/IGWG, UN, UK Cabinet Office",
-    "signalsUpdatedAt": "2026-12-08T01:50:32.478735+00:00"
+    "signalsUpdatedAt": "2026-12-08T23:35:33.764533+00:00"
   },
   "outbreaks": [
     {
@@ -656,14 +656,14 @@
     }
   ],
   "signals": {
-    "checkedAt": "2026-12-08T01:45:35.905477+00:00",
+    "checkedAt": "2026-12-08T23:31:38.704813+00:00",
     "checkedBy": "Automated \u2014 GitHub Actions + live GDELT z-score (mode=timelinevol), headline-checked",
     "items": [
       {
         "id": "hemfever-drc",
         "label": "Hemorrhagic fever \u2014 Central Africa",
         "status": "normal",
-        "note": "z-score -0.3 against 60-day baseline (mean 0.003%, latest 0.0%).",
+        "note": "z-score -0.29 against 60-day baseline (mean 0.003%, latest 0.0%).",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -695,8 +695,8 @@
       {
         "id": "cholera-global",
         "label": "Cholera outbreak \u2014 Global",
-        "status": "normal",
-        "note": "z-score -0.65 against 60-day baseline (mean 0.003%, latest 0.0%).",
+        "status": "error",
+        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -707,7 +707,7 @@
         "id": "avian-flu-human",
         "label": "Avian influenza \u2014 human cases",
         "status": "normal",
-        "note": "z-score -0.21 against 60-day baseline (mean 0.005%, latest 0.0%).",
+        "note": "z-score -0.2 against 60-day baseline (mean 0.005%, latest 0.0%).",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -717,12 +717,19 @@
       {
         "id": "lab-biosafety",
         "label": "Lab biosafety incident / breach",
-        "status": "normal",
-        "note": "z-score -0.38 against 60-day baseline (mean 0.001%, latest 0.0%).",
-        "corroborated": false,
-        "corrobNote": "",
-        "articles": [],
-        "headlineCheck": null,
+        "status": "spike",
+        "note": "z-score 17.05 against 60-day baseline (mean 0.001%, latest 0.025%).",
+        "corroborated": true,
+        "corrobNote": "Matches tracked outbreak: \"Irkutsk Anti-Plague Institute \u2014 Technician Death, Suspected Lab Exposure (Russia)\"",
+        "articles": [
+          {
+            "title": "Manufacturing Danger : The BioLab Story - Run to Failure",
+            "url": "https://www.gpb.org/news/2026/12/08/manufacturing-danger-the-biolab-story-run-failure",
+            "domain": "gpb.org",
+            "date": "20261208T171500Z"
+          }
+        ],
+        "headlineCheck": "confirmed",
         "dismissed": false
       }
     ]
@@ -781,6 +788,24 @@
     }
   },
   "signalHistory": [
+    {
+      "id": "lab-biosafety",
+      "label": "Lab biosafety incident / breach",
+      "status": "spike",
+      "note": "z-score 17.05 against 60-day baseline (mean 0.001%, latest 0.025%).",
+      "corroborated": true,
+      "corrobNote": "Matches tracked outbreak: \"Irkutsk Anti-Plague Institute \u2014 Technician Death, Suspected Lab Exposure (Russia)\"",
+      "articles": [
+        {
+          "title": "Manufacturing Danger : The BioLab Story - Run to Failure",
+          "url": "https://www.gpb.org/news/2026/12/08/manufacturing-danger-the-biolab-story-run-failure",
+          "domain": "gpb.org",
+          "date": "20261208T171500Z"
+        }
+      ],
+      "headlineCheck": "confirmed",
+      "detectedAt": "2026-12-08T23:31:38.704813+00:00"
+    },
     {
       "id": "cholera-global",
       "label": "Cholera outbreak \u2014 Global",
