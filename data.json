@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updatedAt": "2026-12-08T23:35:33.764533+00:00",
+    "updatedAt": "2026-12-09T10:26:52.429732+00:00",
     "source": "Automated \u2014 GitHub Actions (GDELT live signals, ReliefWeb skipped \u2014 no appname)",
     "generator": "manual",
     "contentUpdatedAt": "2026-10-29T02:26:58.077417+00:00",
     "contentSource": "Manual research refresh, 29 Oct 2026 \u2014 WHO DON-620/622, ECDC, UKHSA week 41\u201342, national MoH/DGHS bulletins, WHO/IGWG, UN, UK Cabinet Office",
-    "signalsUpdatedAt": "2026-12-08T23:35:33.764533+00:00"
+    "signalsUpdatedAt": "2026-12-09T10:26:52.429732+00:00"
   },
   "outbreaks": [
     {
@@ -656,7 +656,7 @@
     }
   ],
   "signals": {
-    "checkedAt": "2026-12-08T23:31:38.704813+00:00",
+    "checkedAt": "2026-12-09T10:20:09.236244+00:00",
     "checkedBy": "Automated \u2014 GitHub Actions + live GDELT z-score (mode=timelinevol), headline-checked",
     "items": [
       {
@@ -695,8 +695,8 @@
       {
         "id": "cholera-global",
         "label": "Cholera outbreak \u2014 Global",
-        "status": "error",
-        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
+        "status": "normal",
+        "note": "z-score -0.63 against 60-day baseline (mean 0.003%, latest 0.0%).",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -706,8 +706,8 @@
       {
         "id": "avian-flu-human",
         "label": "Avian influenza \u2014 human cases",
-        "status": "normal",
-        "note": "z-score -0.2 against 60-day baseline (mean 0.005%, latest 0.0%).",
+        "status": "error",
+        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -717,19 +717,12 @@
       {
         "id": "lab-biosafety",
         "label": "Lab biosafety incident / breach",
-        "status": "spike",
-        "note": "z-score 17.05 against 60-day baseline (mean 0.001%, latest 0.025%).",
-        "corroborated": true,
-        "corrobNote": "Matches tracked outbreak: \"Irkutsk Anti-Plague Institute \u2014 Technician Death, Suspected Lab Exposure (Russia)\"",
-        "articles": [
-          {
-            "title": "Manufacturing Danger : The BioLab Story - Run to Failure",
-            "url": "https://www.gpb.org/news/2026/12/08/manufacturing-danger-the-biolab-story-run-failure",
-            "domain": "gpb.org",
-            "date": "20261208T171500Z"
-          }
-        ],
-        "headlineCheck": "confirmed",
+        "status": "error",
+        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
+        "corroborated": false,
+        "corrobNote": "",
+        "articles": [],
+        "headlineCheck": null,
         "dismissed": false
       }
     ]
@@ -745,10 +738,10 @@
     "preprints": {
       "ebola / bundibugyo": {
         "status": "normal",
-        "recentCount": 13,
-        "priorCount": 13,
+        "recentCount": 14,
+        "priorCount": 12,
         "method": "europepmc",
-        "note": "13 preprint(s) with 'ebola / bundibugyo' in the title or abstract in the last 14 days, vs 13 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "14 preprint(s) with 'ebola / bundibugyo' in the title or abstract in the last 14 days, vs 12 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
       },
       "cholera": {
         "status": "normal",
@@ -759,31 +752,27 @@
       },
       "measles": {
         "status": "normal",
-        "recentCount": 8,
+        "recentCount": 9,
         "priorCount": 11,
         "method": "europepmc",
-        "note": "8 preprint(s) with 'measles' in the title or abstract in the last 14 days, vs 11 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "9 preprint(s) with 'measles' in the title or abstract in the last 14 days, vs 11 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
       },
       "avian influenza / H5N1": {
-        "status": "normal",
-        "recentCount": 5,
-        "priorCount": 8,
+        "status": "error",
         "method": "europepmc",
-        "note": "5 preprint(s) with 'avian influenza / H5N1' in the title or abstract in the last 14 days, vs 8 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "Fetch failed: The read operation timed out"
       },
       "mpox": {
         "status": "normal",
         "recentCount": 3,
-        "priorCount": 8,
+        "priorCount": 10,
         "method": "europepmc",
-        "note": "3 preprint(s) with 'mpox' in the title or abstract in the last 14 days, vs 8 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "3 preprint(s) with 'mpox' in the title or abstract in the last 14 days, vs 10 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
       },
       "nipah": {
-        "status": "normal",
-        "recentCount": 2,
-        "priorCount": 2,
+        "status": "error",
         "method": "europepmc",
-        "note": "2 preprint(s) with 'nipah' in the title or abstract in the last 14 days, vs 2 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "Fetch failed: HTTP Error 503: Service Temporarily Unavailable"
       }
     }
   },
