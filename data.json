@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updatedAt": "2026-12-16T05:57:56.812730+00:00",
+    "updatedAt": "2026-12-16T21:13:06.696474+00:00",
     "source": "Automated \u2014 GitHub Actions (GDELT live signals, ReliefWeb skipped \u2014 no appname)",
     "generator": "manual",
     "contentUpdatedAt": "2026-12-11T02:35:57.242938+00:00",
     "contentSource": "Manual research refresh, 11 Dec 2026 - White House NSTM-6, EO 14292 timeline, WHO IGWG9 documents, UNOG/UNODA BWC WG10, RAND RR-A5277-1 / RR-A5112-1 / RR-A3797-1 / RR-A4591-1 / RR-A4741-2, Science 390(6768) and 393(6811)",
-    "signalsUpdatedAt": "2026-12-16T05:57:56.812730+00:00"
+    "signalsUpdatedAt": "2026-12-16T21:13:06.696474+00:00"
   },
   "outbreaks": [
     {
@@ -688,7 +688,7 @@
     }
   ],
   "signals": {
-    "checkedAt": "2026-12-16T05:54:20.419886+00:00",
+    "checkedAt": "2026-12-16T21:11:35.776363+00:00",
     "checkedBy": "Automated \u2014 GitHub Actions + live GDELT z-score (mode=timelinevol), headline-checked",
     "items": [
       {
@@ -706,7 +706,7 @@
         "id": "unknown-pneumonia",
         "label": "Unknown pneumonia / mystery illness cluster",
         "status": "error",
-        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
+        "note": "Fetch failed: Unexpected GDELT response shape (no timeline data)",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -717,7 +717,7 @@
         "id": "mass-illness-sasia",
         "label": "Mass illness \u2014 South Asia",
         "status": "error",
-        "note": "Fetch failed: Unexpected GDELT response shape (no timeline data)",
+        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -769,40 +769,34 @@
     },
     "preprints": {
       "ebola / bundibugyo": {
-        "status": "normal",
-        "recentCount": 12,
-        "priorCount": 13,
+        "status": "error",
         "method": "europepmc",
-        "note": "12 preprint(s) with 'ebola / bundibugyo' in the title or abstract in the last 14 days, vs 13 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "Fetch failed: HTTP Error 503: "
       },
       "cholera": {
-        "status": "normal",
-        "recentCount": 6,
-        "priorCount": 4,
+        "status": "error",
         "method": "europepmc",
-        "note": "6 preprint(s) with 'cholera' in the title or abstract in the last 14 days, vs 4 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "Fetch failed: HTTP Error 503: "
       },
       "measles": {
         "status": "error",
         "method": "europepmc",
-        "note": "Fetch failed: HTTP Error 503: Service Temporarily Unavailable"
+        "note": "Fetch failed: HTTP Error 503: "
       },
       "avian influenza / H5N1": {
         "status": "error",
         "method": "europepmc",
-        "note": "Fetch failed: HTTP Error 503: Service Temporarily Unavailable"
+        "note": "Fetch failed: HTTP Error 503: "
       },
       "mpox": {
         "status": "error",
         "method": "europepmc",
-        "note": "Fetch failed: HTTP Error 503: Service Temporarily Unavailable"
+        "note": "Fetch failed: HTTP Error 503: "
       },
       "nipah": {
-        "status": "normal",
-        "recentCount": 4,
-        "priorCount": 1,
+        "status": "error",
         "method": "europepmc",
-        "note": "4 preprint(s) with 'nipah' in the title or abstract in the last 14 days, vs 1 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "Fetch failed: HTTP Error 503: "
       }
     }
   },
