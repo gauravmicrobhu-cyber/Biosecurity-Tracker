@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updatedAt": "2026-12-19T04:35:59.870990+00:00",
+    "updatedAt": "2026-12-19T16:58:08.475834+00:00",
     "source": "Automated \u2014 GitHub Actions (GDELT live signals, ReliefWeb skipped \u2014 no appname)",
     "generator": "manual",
     "contentUpdatedAt": "2026-12-11T02:35:57.242938+00:00",
     "contentSource": "Manual research refresh, 11 Dec 2026 - White House NSTM-6, EO 14292 timeline, WHO IGWG9 documents, UNOG/UNODA BWC WG10, RAND RR-A5277-1 / RR-A5112-1 / RR-A3797-1 / RR-A4591-1 / RR-A4741-2, Science 390(6768) and 393(6811)",
-    "signalsUpdatedAt": "2026-12-19T04:35:59.870990+00:00"
+    "signalsUpdatedAt": "2026-12-19T16:58:08.475834+00:00"
   },
   "outbreaks": [
     {
@@ -688,14 +688,14 @@
     }
   ],
   "signals": {
-    "checkedAt": "2026-12-19T04:35:04.146538+00:00",
+    "checkedAt": "2026-12-19T16:57:29.012985+00:00",
     "checkedBy": "Automated \u2014 GitHub Actions + live GDELT z-score (mode=timelinevol), headline-checked",
     "items": [
       {
         "id": "hemfever-drc",
         "label": "Hemorrhagic fever \u2014 Central Africa",
-        "status": "error",
-        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
+        "status": "normal",
+        "note": "z-score -0.27 against 60-day baseline (mean 0.002%, latest 0.0%).",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -706,7 +706,7 @@
         "id": "unknown-pneumonia",
         "label": "Unknown pneumonia / mystery illness cluster",
         "status": "error",
-        "note": "Fetch failed: Unexpected GDELT response shape (no timeline data)",
+        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -717,7 +717,7 @@
         "id": "mass-illness-sasia",
         "label": "Mass illness \u2014 South Asia",
         "status": "error",
-        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
+        "note": "Fetch failed: Unexpected GDELT response shape (no timeline data)",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
