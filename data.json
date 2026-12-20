@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updatedAt": "2026-12-20T04:19:29.199752+00:00",
+    "updatedAt": "2026-12-20T17:18:50.969896+00:00",
     "source": "Automated \u2014 GitHub Actions (GDELT live signals, ReliefWeb skipped \u2014 no appname)",
     "generator": "manual",
     "contentUpdatedAt": "2026-12-11T02:35:57.242938+00:00",
     "contentSource": "Manual research refresh, 11 Dec 2026 - White House NSTM-6, EO 14292 timeline, WHO IGWG9 documents, UNOG/UNODA BWC WG10, RAND RR-A5277-1 / RR-A5112-1 / RR-A3797-1 / RR-A4591-1 / RR-A4741-2, Science 390(6768) and 393(6811)",
-    "signalsUpdatedAt": "2026-12-20T04:19:29.199752+00:00"
+    "signalsUpdatedAt": "2026-12-20T17:18:50.969896+00:00"
   },
   "outbreaks": [
     {
@@ -688,14 +688,14 @@
     }
   ],
   "signals": {
-    "checkedAt": "2026-12-20T04:19:01.117066+00:00",
+    "checkedAt": "2026-12-20T17:18:20.661652+00:00",
     "checkedBy": "Automated \u2014 GitHub Actions + live GDELT z-score (mode=timelinevol), headline-checked",
     "items": [
       {
         "id": "hemfever-drc",
         "label": "Hemorrhagic fever \u2014 Central Africa",
-        "status": "normal",
-        "note": "z-score -0.26 against 60-day baseline (mean 0.002%, latest 0.0%).",
+        "status": "error",
+        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -717,7 +717,7 @@
         "id": "mass-illness-sasia",
         "label": "Mass illness \u2014 South Asia",
         "status": "error",
-        "note": "Fetch failed: Unexpected GDELT response shape (no timeline data)",
+        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -727,8 +727,8 @@
       {
         "id": "cholera-global",
         "label": "Cholera outbreak \u2014 Global",
-        "status": "error",
-        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
+        "status": "normal",
+        "note": "z-score -0.46 against 60-day baseline (mean 0.003%, latest 0.0%).",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -738,8 +738,8 @@
       {
         "id": "avian-flu-human",
         "label": "Avian influenza \u2014 human cases",
-        "status": "error",
-        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
+        "status": "normal",
+        "note": "z-score -0.2 against 60-day baseline (mean 0.004%, latest 0.0%).",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -749,8 +749,8 @@
       {
         "id": "lab-biosafety",
         "label": "Lab biosafety incident / breach",
-        "status": "error",
-        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
+        "status": "normal",
+        "note": "z-score -0.22 against 60-day baseline (mean 0.001%, latest 0.0%).",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
