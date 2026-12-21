@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updatedAt": "2026-12-21T04:46:43.150067+00:00",
+    "updatedAt": "2026-12-21T21:15:01.191759+00:00",
     "source": "Automated \u2014 GitHub Actions (GDELT live signals, ReliefWeb skipped \u2014 no appname)",
     "generator": "manual",
     "contentUpdatedAt": "2026-12-11T02:35:57.242938+00:00",
     "contentSource": "Manual research refresh, 11 Dec 2026 - White House NSTM-6, EO 14292 timeline, WHO IGWG9 documents, UNOG/UNODA BWC WG10, RAND RR-A5277-1 / RR-A5112-1 / RR-A3797-1 / RR-A4591-1 / RR-A4741-2, Science 390(6768) and 393(6811)",
-    "signalsUpdatedAt": "2026-12-21T04:46:43.150067+00:00"
+    "signalsUpdatedAt": "2026-12-21T21:15:01.191759+00:00"
   },
   "outbreaks": [
     {
@@ -688,7 +688,7 @@
     }
   ],
   "signals": {
-    "checkedAt": "2026-12-21T04:45:07.339533+00:00",
+    "checkedAt": "2026-12-21T21:14:22.427709+00:00",
     "checkedBy": "Automated \u2014 GitHub Actions + live GDELT z-score (mode=timelinevol), headline-checked",
     "items": [
       {
@@ -706,7 +706,7 @@
         "id": "unknown-pneumonia",
         "label": "Unknown pneumonia / mystery illness cluster",
         "status": "error",
-        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
+        "note": "Fetch failed: Unexpected GDELT response shape (no timeline data)",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -727,8 +727,8 @@
       {
         "id": "cholera-global",
         "label": "Cholera outbreak \u2014 Global",
-        "status": "normal",
-        "note": "z-score -0.44 against 60-day baseline (mean 0.003%, latest 0.0%).",
+        "status": "error",
+        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -738,8 +738,8 @@
       {
         "id": "avian-flu-human",
         "label": "Avian influenza \u2014 human cases",
-        "status": "normal",
-        "note": "z-score -0.2 against 60-day baseline (mean 0.004%, latest 0.0%).",
+        "status": "error",
+        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -749,8 +749,8 @@
       {
         "id": "lab-biosafety",
         "label": "Lab biosafety incident / breach",
-        "status": "normal",
-        "note": "z-score -0.22 against 60-day baseline (mean 0.001%, latest 0.0%).",
+        "status": "error",
+        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -770,10 +770,10 @@
     "preprints": {
       "ebola / bundibugyo": {
         "status": "normal",
-        "recentCount": 7,
+        "recentCount": 9,
         "priorCount": 15,
         "method": "europepmc",
-        "note": "7 preprint(s) with 'ebola / bundibugyo' in the title or abstract in the last 14 days, vs 15 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "9 preprint(s) with 'ebola / bundibugyo' in the title or abstract in the last 14 days, vs 15 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
       },
       "cholera": {
         "status": "normal",
@@ -805,10 +805,10 @@
       },
       "nipah": {
         "status": "normal",
-        "recentCount": 3,
+        "recentCount": 4,
         "priorCount": 2,
         "method": "europepmc",
-        "note": "3 preprint(s) with 'nipah' in the title or abstract in the last 14 days, vs 2 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "4 preprint(s) with 'nipah' in the title or abstract in the last 14 days, vs 2 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
       }
     }
   },
