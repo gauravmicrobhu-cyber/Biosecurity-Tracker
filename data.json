@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updatedAt": "2026-12-24T18:40:41.787864+00:00",
+    "updatedAt": "2026-12-25T05:21:12.865790+00:00",
     "source": "Automated \u2014 GitHub Actions (GDELT live signals, ReliefWeb skipped \u2014 no appname)",
     "generator": "manual",
     "contentUpdatedAt": "2026-12-11T02:35:57.242938+00:00",
     "contentSource": "Manual research refresh, 11 Dec 2026 - White House NSTM-6, EO 14292 timeline, WHO IGWG9 documents, UNOG/UNODA BWC WG10, RAND RR-A5277-1 / RR-A5112-1 / RR-A3797-1 / RR-A4591-1 / RR-A4741-2, Science 390(6768) and 393(6811)",
-    "signalsUpdatedAt": "2026-12-24T18:40:41.787864+00:00"
+    "signalsUpdatedAt": "2026-12-25T05:21:12.865790+00:00"
   },
   "outbreaks": [
     {
@@ -688,14 +688,14 @@
     }
   ],
   "signals": {
-    "checkedAt": "2026-12-24T18:40:03.923033+00:00",
+    "checkedAt": "2026-12-25T05:20:21.520169+00:00",
     "checkedBy": "Automated \u2014 GitHub Actions + live GDELT z-score (mode=timelinevol), headline-checked",
     "items": [
       {
         "id": "hemfever-drc",
         "label": "Hemorrhagic fever \u2014 Central Africa",
         "status": "normal",
-        "note": "z-score -0.25 against 60-day baseline (mean 0.002%, latest 0.0%).",
+        "note": "z-score -0.26 against 60-day baseline (mean 0.002%, latest 0.0%).",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -717,7 +717,7 @@
         "id": "mass-illness-sasia",
         "label": "Mass illness \u2014 South Asia",
         "status": "error",
-        "note": "Fetch failed: Unexpected GDELT response shape (no timeline data)",
+        "note": "Fetch failed: HTTP Error 429: Too Many Requests",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -728,7 +728,7 @@
         "id": "cholera-global",
         "label": "Cholera outbreak \u2014 Global",
         "status": "normal",
-        "note": "z-score -0.43 against 60-day baseline (mean 0.003%, latest 0.0%).",
+        "note": "z-score -0.44 against 60-day baseline (mean 0.003%, latest 0.0%).",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
@@ -771,44 +771,44 @@
       "ebola / bundibugyo": {
         "status": "normal",
         "recentCount": 9,
-        "priorCount": 11,
+        "priorCount": 12,
         "method": "europepmc",
-        "note": "9 preprint(s) with 'ebola / bundibugyo' in the title or abstract in the last 14 days, vs 11 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "9 preprint(s) with 'ebola / bundibugyo' in the title or abstract in the last 14 days, vs 12 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
       },
       "cholera": {
         "status": "normal",
         "recentCount": 7,
-        "priorCount": 5,
+        "priorCount": 6,
         "method": "europepmc",
-        "note": "7 preprint(s) with 'cholera' in the title or abstract in the last 14 days, vs 5 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "7 preprint(s) with 'cholera' in the title or abstract in the last 14 days, vs 6 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
       },
       "measles": {
         "status": "normal",
         "recentCount": 9,
-        "priorCount": 6,
+        "priorCount": 8,
         "method": "europepmc",
-        "note": "9 preprint(s) with 'measles' in the title or abstract in the last 14 days, vs 6 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "9 preprint(s) with 'measles' in the title or abstract in the last 14 days, vs 8 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
       },
       "avian influenza / H5N1": {
-        "status": "elevated",
-        "recentCount": 12,
-        "priorCount": 5,
+        "status": "normal",
+        "recentCount": 10,
+        "priorCount": 6,
         "method": "europepmc",
-        "note": "12 preprint(s) with 'avian influenza / H5N1' in the title or abstract in the last 14 days, vs 5 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "10 preprint(s) with 'avian influenza / H5N1' in the title or abstract in the last 14 days, vs 6 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
       },
       "mpox": {
         "status": "normal",
-        "recentCount": 5,
-        "priorCount": 4,
+        "recentCount": 4,
+        "priorCount": 6,
         "method": "europepmc",
-        "note": "5 preprint(s) with 'mpox' in the title or abstract in the last 14 days, vs 4 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "4 preprint(s) with 'mpox' in the title or abstract in the last 14 days, vs 6 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
       },
       "nipah": {
         "status": "normal",
-        "recentCount": 3,
+        "recentCount": 2,
         "priorCount": 3,
         "method": "europepmc",
-        "note": "3 preprint(s) with 'nipah' in the title or abstract in the last 14 days, vs 3 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
+        "note": "2 preprint(s) with 'nipah' in the title or abstract in the last 14 days, vs 3 in the prior 14 days (preprint servers indexed by Europe PMC, which include bioRxiv and medRxiv)."
       }
     }
   },
