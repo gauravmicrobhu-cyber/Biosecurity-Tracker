@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updatedAt": "2026-12-31T05:42:31.529522+00:00",
+    "updatedAt": "2026-12-31T20:01:26.709920+00:00",
     "source": "Automated \u2014 GitHub Actions (GDELT live signals, ReliefWeb skipped \u2014 no appname)",
     "generator": "manual",
     "contentUpdatedAt": "2026-12-11T02:35:57.242938+00:00",
     "contentSource": "Manual research refresh, 11 Dec 2026 - White House NSTM-6, EO 14292 timeline, WHO IGWG9 documents, UNOG/UNODA BWC WG10, RAND RR-A5277-1 / RR-A5112-1 / RR-A3797-1 / RR-A4591-1 / RR-A4741-2, Science 390(6768) and 393(6811)",
-    "signalsUpdatedAt": "2026-12-31T05:42:31.529522+00:00"
+    "signalsUpdatedAt": "2026-12-31T20:01:26.709920+00:00"
   },
   "outbreaks": [
     {
@@ -688,7 +688,7 @@
     }
   ],
   "signals": {
-    "checkedAt": "2026-12-31T05:42:06.036076+00:00",
+    "checkedAt": "2026-12-31T20:00:43.089545+00:00",
     "checkedBy": "Automated \u2014 GitHub Actions + live GDELT z-score (mode=timelinevol), headline-checked",
     "items": [
       {
@@ -739,7 +739,7 @@
         "id": "avian-flu-human",
         "label": "Avian influenza \u2014 human cases",
         "status": "normal",
-        "note": "z-score 0.26 against 60-day baseline (mean 0.004%, latest 0.009%).",
+        "note": "z-score -0.06 against 60-day baseline (mean 0.004%, latest 0.003%).",
         "corroborated": false,
         "corrobNote": "",
         "articles": [],
